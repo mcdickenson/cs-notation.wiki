@@ -1,4 +1,5 @@
 **!** ("bang", aka "exclamation point")
+
 1. Factorial: `x!` denotes the factorial of `x`, which denotes the product of `x` and all positive integers less than `x`. For example, `4! = 4 × 3 × 2 × 1 = 24`.
 2. Negation: in logical notation `!x` is typically read as "not x", meaning the opposite of `x`. For example, if `x` is a true proposition, then `!x` is false. More commonly in CS papers, negation is indicated by the symbol `¬` [[ref](http://en.wikipedia.org/wiki/Negation)]. 
 
