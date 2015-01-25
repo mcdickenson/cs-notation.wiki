@@ -46,7 +46,7 @@ Ideally, the wiki would have sufficient content to enable a non-CS major to read
 Additional resources include:
 
 - Wikipedia's [math symbols page](http://en.wikipedia.org/wiki/List_of_mathematical_symbols)
-- *The Art of Programming*, Volume 1 [[wiki](http://en.wikipedia.org/wiki/The_Art_of_Computer_Programming)]
+- *The Art of Computer Programming*, Volume 1 [[wiki](http://en.wikipedia.org/wiki/The_Art_of_Computer_Programming)]
 - [Shape catcher](http://shapecatcher.com/)
 - List of LaTeX [math symbols](http://web.ift.uib.no/Teori/KURS/WRK/TeX/symALL.html)
 
